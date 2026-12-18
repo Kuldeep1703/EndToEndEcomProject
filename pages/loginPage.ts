@@ -1,4 +1,4 @@
-import {Page,Locator, expect} from "@playwright/test";
+import {Page,Locator} from "@playwright/test";
 
 export class LoginPage {
 
@@ -22,8 +22,7 @@ async navigateToLoginPAge (){
 await this.page.goto('https://www.saucedemo.com/');
 
 }
-
-async login(username:string,password:string){
+async login(username:string,password:string) {
 
 await this.username.fill(username);
 await this.password.fill(password);

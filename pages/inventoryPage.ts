@@ -52,11 +52,18 @@ export class inventoryPage {
 
    async addToCart(productName:string){
 
-  const product = this.page.locator('.inventory_item').filter({hasText:productName});
-   await this.page.locator('.btn btn_primary.btn_small.btn_inventory ').click()
+  const product = this.productItem.filter({hasText:productName});
+     await product.getByRole('button', {
+        name: 'Add to cart'
+    }).click();
+
 
 
    }
+
+   async clickCart() {
+    await this.CartButton.click();
+}
 
 
 }
