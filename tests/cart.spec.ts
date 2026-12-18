@@ -35,7 +35,7 @@ test('verify CartPage',async({page})=>{
   await cart.removeCartItem();
 
   await expect (cart.CartItem).toHaveCount(0);
-
+ 
   
 
 
